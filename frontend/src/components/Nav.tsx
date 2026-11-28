@@ -26,7 +26,7 @@ export function Logo({ light }: { light?: boolean }) {
 export function Nav() {
   const path = usePathname();
   return (
-    <header className="no-print sticky top-0 z-30 border-b border-line/70 bg-bg/85 backdrop-blur-md">
+    <header className="no-print sticky top-0 z-30 border-b border-line/70 bg-bg/85 pt-[env(safe-area-inset-top)] backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <Link href="/" aria-label="FITMAP 홈">
           <Logo />
