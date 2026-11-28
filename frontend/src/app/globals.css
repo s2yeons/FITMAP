@@ -57,6 +57,19 @@ body {
   font-feature-settings: "tnum" 1;
   -webkit-font-smoothing: antialiased;
   word-break: keep-all;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 홈 화면 앱(standalone)으로 실행될 때: 당겨서 새로고침 바운스와 좌우 노치 대응 */
+@media (display-mode: standalone) {
+  html,
+  body {
+    overscroll-behavior-y: none;
+  }
+  body {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
 }
 
 .card {
